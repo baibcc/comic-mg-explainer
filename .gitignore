@@ -1,0 +1,20 @@
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+
+# 本地使用记录 / 缓存（含个人项目名与本地路径）
+resources/bgm/usage-history.json
+resources/bgm/catalog.json
+*.usage.json
+
+# 临时与导出产物
+*.mp4
+*.mov
+output/
+build/
+.node_modules/
+
+# IDE
+.idea/
+.vscode/

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>第 12 期《不锈钢》3:4 封面（复用首幕原画 p0_a · 大字居中安全区）</title>
+  <style>
+    @font-face { font-family: 'ComicDisplay'; src: url('fonts/SmileySans-Oblique.ttf') format('truetype'); font-weight: 900; font-display: block; }
+    @font-face { font-family: 'ComicHeavy'; src: url('fonts/Alibaba-PuHuiTi-Heavy.otf') format('opentype'); font-weight: 900; font-display: block; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 1200px; height: 1600px; overflow: hidden; background: #141218; }
+    svg { display: block; width: 1200px; height: 1600px; }
+  </style>
+</head>
+<body>
+  <svg viewBox="0 0 1200 1600" width="1200" height="1600" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="cov34-band" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#141218" stop-opacity="0" />
+        <stop offset="22%" stop-color="#141218" stop-opacity="0.58" />
+        <stop offset="78%" stop-color="#141218" stop-opacity="0.62" />
+        <stop offset="100%" stop-color="#141218" stop-opacity="0" />
+      </linearGradient>
+      <linearGradient id="cov34-gold" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#FFFDF5" />
+        <stop offset="48%" stop-color="#FFE066" />
+        <stop offset="100%" stop-color="#F49B24" />
+      </linearGradient>
+      <pattern id="cov34-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+        <circle cx="8" cy="8" r="2.2" fill="#141218" fill-opacity="0.14" />
+      </pattern>
+    </defs>
+
+    <rect x="0" y="0" width="1200" height="1600" fill="#F3E9D2" />
+    <!-- 直接复用第 0 幕首图 p0_a.jpg（原生 3:4 满幅无裁切） -->
+    <image href="assets/panels/p0_a.jpg" x="26" y="26" width="1148" height="1548" preserveAspectRatio="xMidYMid slice" />
+    <rect x="26" y="26" width="1148" height="1548" fill="url(#cov34-dots)" opacity="0.45" />
+    <!-- 中部标题强对比暗幕带（垂直 30%–65% 安全区），底部不锈钢刀叉主体完整露脸 -->
+    <rect x="26" y="380" width="1148" height="620" fill="url(#cov34-band)" />
+    <rect x="20" y="20" width="1160" height="1560" fill="none" stroke="#141218" stroke-width="16" />
+
+    <!-- 顶部轻角标 -->
+    <g transform="translate(62,62) rotate(-2)">
+      <rect x="6" y="6" width="248" height="62" rx="9" fill="#141218" />
+      <rect x="0" y="0" width="248" height="62" rx="9" fill="#D64045" stroke="#141218" stroke-width="5.5" />
+      <text x="124" y="43" text-anchor="middle" font-family="'ComicHeavy',sans-serif" font-size="32" fill="#FFFDF5">ISSUE #12</text>
+    </g>
+    <g transform="translate(810,62) rotate(2)">
+      <rect x="6" y="6" width="328" height="62" rx="9" fill="#141218" />
+      <rect x="0" y="0" width="328" height="62" rx="9" fill="#F4C44E" stroke="#141218" stroke-width="5.5" />
+      <text x="164" y="43" text-anchor="middle" font-family="'ComicHeavy',sans-serif" font-size="30" fill="#141218">★ 意外发明史</text>
+    </g>
+
+    <!-- 核心粗体主标题：垂直居中在 32%–58% 安全带，粗厚描边+硬阴影 -->
+    <g transform="translate(600,595) rotate(-1.8)">
+      <text x="14" y="14" text-anchor="middle" font-family="'ComicHeavy','ComicDisplay',sans-serif" font-size="154" fill="#141218" stroke="#141218" stroke-width="34" paint-order="stroke" letter-spacing="4">家家用的不锈钢</text>
+      <text x="0" y="0" text-anchor="middle" font-family="'ComicHeavy','ComicDisplay',sans-serif" font-size="154" fill="#FFFDF5" stroke="#141218" stroke-width="20" paint-order="stroke" letter-spacing="4">家家用的不锈钢</text>
+    </g>
+    <g transform="translate(600,775) rotate(-1.8)">
+      <text x="14" y="14" text-anchor="middle" font-family="'ComicHeavy','ComicDisplay',sans-serif" font-size="122" fill="#141218" stroke="#141218" stroke-width="32" paint-order="stroke" letter-spacing="2">竟是炼枪管意外得来</text>
+      <text x="0" y="0" text-anchor="middle" font-family="'ComicHeavy','ComicDisplay',sans-serif" font-size="122" fill="url(#cov34-gold)" stroke="#141218" stroke-width="19" paint-order="stroke" letter-spacing="2">竟是炼枪管意外得来</text>
+    </g>
+
+    <!-- 紧跟主标题下方的赤陶红副标条（落在 ~56% 安全带内，不遮挡下方刀叉） -->
+    <g transform="translate(600,900) rotate(-1.2)">
+      <rect x="-440" y="-42" width="880" height="84" rx="14" fill="#141218" transform="translate(9,9)" />
+      <rect x="-440" y="-42" width="880" height="84" rx="14" fill="#D64045" stroke="#141218" stroke-width="7" />
+      <text x="0" y="15" text-anchor="middle" font-family="'ComicHeavy',sans-serif" font-size="38" fill="#FFFDF5" letter-spacing="2">1913年强酸泼上去零锈斑 · 造就厨房传奇！</text>
+    </g>
+  </svg>
+</body>
+</html>
