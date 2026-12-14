@@ -1,41 +1,44 @@
-# 美式漫画 · 侦探大画桌完播增强版技能包
+# Comic MG Explainer
 
-本技能包完整保留了复古美式图像小说 + 2.5D 侦探大画桌漫游科普动画的全部视觉规范、图形运动物理、光影美感算法、15+ 复古小组件绘制源码、通用真 4K 底图与透明道具、5 款免费可商用字体及 49 类音效。
+**把一段科普讲稿，拆成一桌能看懂的漫画线索。** [English guide](README.en.md)
 
-## 目录结构
+这是一个面向 Codex 的中文创作技能包。它把复古美漫分镜、侦探画桌运镜、SVG 图解和逐帧导出流程放在同一个项目里。默认成片规格为 1080 × 1440，30 fps。
 
-- `SKILL.md`：完整端到端制作规范（3:4 竖方 `1080×1440` 30fps 主力版，含侦探线索墙、零回弹顺滑转场、单行优先字幕与 QA 门禁）。
-- `references/`
-  - `art-style-bible.md`：复古美漫视觉圣经、角色圣经与绝对无字生图规范。
-  - `motion-and-editing.md`：3:4 版式、运动物理、MG 特效、音频分层混音规范。
-  - `widgets-and-motion-code-guide.md`：**64 个图形运动、光影美感与小组件绘制函数速查手册**。
-  - `portable-ai-prompt.md`：可发给任意 AI 的通用复刻提示词。
-  - `hook-keywords.md`：开篇聚光大字与角标参考。
-- `code-templates/`（100% 纯前端 SVG/HTML/Canvas 确定性引擎，零外部密钥）
-  - `detective-tabletop-template.html`：3:4 侦探画桌主舞台模板。
-  - `engine_3x4_detective.js`：30fps 引擎、9 档震屏耦合、单行优先字幕、`IS_RENDER_MODE` 双模式切换。
-  - `scenes_3x4_detective.js`：完整图形运动、流光红绳、红图钉、绝密档案、丁达尔体积光、12fps 抽帧明火、15+ 复古实验室小组件、定制进度条源码。
-  - `cover_3x4.html` / `cover_4x3.html`：双尺寸封面模板。
-  - `render_3x4.mjs`：Playwright + FFmpeg 离线 30fps 逐帧渲染脚本（已脱敏）。
-- `resources/`
-  - `tabletop/`：通用真 4K 画室大画桌底图（`studio_desk_4k.jpg` `3086×4114`）、宽景参考底图（`comic_desk_bg.jpg`）、1:1 平铺木纹（`tabletop_wood_4k.jpg`）及 6 件透明文具道具（圆规/直尺/放大镜/墨水/钢笔/铅笔）。
-  - `style-refs/`：人物与道具两张核心画风参考图。
-  - `fonts/`：5 款免费可商用字体（阿里巴巴普惠体 Bold/Heavy、得意黑、站酷快乐体、站酷庆科黄油体）。
-  - `sfx/`：49 类短视频卡点 WAV 音效与用法清单。
-- `scripts/extract-25d-vision.swift`：macOS 原生 Vision 前景 2.5D 抠图脚本（纯本地运行，零密钥）。
-- `demo/`：成品演示样片（见下）。
+[观看《降落伞》81 秒成片](https://github.com/baibcc/comic-mg-explainer/blob/main/demo/13-降落伞/13-降落伞-3x4-侦探画桌完播增强版.mp4) · [浏览 14 张关键帧](https://github.com/baibcc/comic-mg-explainer/tree/main/demo/13-降落伞/keyframes) · [离线示例源码](preview.html)
 
-## 成品演示（Demo）
+| ① 建立空间 | ② 主角破框 | ③ 伞面展开 |
+|:---:|:---:|:---:|
+| ![画桌](https://raw.githubusercontent.com/baibcc/comic-mg-explainer/main/demo/13-降落伞/keyframes/kf_01_desk_overview.png) | ![破框](https://raw.githubusercontent.com/baibcc/comic-mg-explainer/main/demo/13-降落伞/keyframes/kf_02_s0_hero_burst.png) | ![开伞](https://raw.githubusercontent.com/baibcc/comic-mg-explainer/main/demo/13-降落伞/keyframes/kf_03_s0_snap_open.png) |
 
-第 13 期《降落伞》—— 用本技能包端到端产出的 81 秒成片（3:4 竖方 `1080×1440`，30fps），完整演示「侦探大画桌漫游 + 流光红绳线索墙 + 复古美漫原画 + 丁达尔体积光」的最终效果。
+## 先看一个能改的例子
 
-- 成片：[`demo/13-降落伞/13-降落伞-3x4-侦探画桌完播增强版.mp4`](demo/13-降落伞/13-降落伞-3x4-侦探画桌完播增强版.mp4)
-- 关键帧（14 张分镜截图）：[`demo/13-降落伞/keyframes/`](demo/13-降落伞/keyframes/)
+下载并解压整个项目，双击根目录的 [preview.html](preview.html)。用左右方向键切换蛾眉月、上弦月和满月。无需联网、API 密钥或安装依赖。
 
-| 开篇 · 画桌全貌 | 破框主角冲击 | 张伞瞬间 |
+试着编辑文件末尾的 `cards` 数组。每张卡第一项是月面亮区的 SVG 路径，第二项是解说词。保存并刷新浏览器即可看到变化。这个小例子演示分镜与图解的对应关系，不包含音轨或视频导出。
+
+## 在 Codex 中使用
+
+在 Codex 中打开解压后的目录，新建对话并粘贴下面的请求。也可以将整个技能目录放在项目的 `.agents/skills/comic-mg-explainer/` 下，保留 [SKILL.md](SKILL.md) 和所有子目录。
+
+> 请阅读 SKILL.md，以“为什么会有月相”为题，先做 3 张分镜。每张列出时长、旁白、主体位置、镜头运动和需要验证的科学事实。参考 preview.html，把结果写入新文件 storyboard.md，保留原模板。本轮只做分镜。
+
+核对解说后，再让 Codex 按 [美术规范](references/art-style-bible.md) 准备图层，按 [运动规范](references/motion-and-editing.md) 编排镜头，并从 [图解函数手册](references/widgets-and-motion-code-guide.md) 选取适合主题的组件。
+
+## 从分镜到成片
+
+| 阶段 | 入口 | 需要准备 |
 |---|---|---|
-| ![画桌全貌](demo/13-降落伞/keyframes/kf_01_desk_overview.png) | ![主角破框](demo/13-降落伞/keyframes/kf_02_s0_hero_burst.png) | ![张伞瞬间](demo/13-降落伞/keyframes/kf_03_s0_snap_open.png) |
+| 美术 | [桌面与道具](resources/tabletop/README.md) | 当期原画、透明前景和背景 |
+| 舞台 | [画桌模板](code-templates/detective-tabletop-template.html) | 当期样式、时间轴和素材路径 |
+| 动效 | [场景](code-templates/scenes_3x4_detective.js) · [引擎](code-templates/engine_3x4_detective.js) | 对齐画面、字幕与旁白 |
+| 导出 | [渲染脚本](code-templates/render_3x4.mjs) | Node.js、Playwright、Chromium、FFmpeg 和混音音轨 |
 
-| 因果公式 | 结尾金句 |
-|---|---|
-| ![因果公式](demo/13-降落伞/keyframes/kf_13_s4_causal_formula.png) | ![结尾金句](demo/13-降落伞/keyframes/kf_14_s4_finale_trivia.png) |
+**模板范围**　渲染脚本沿用第 12 期《不锈钢》的文件名与取样时间。第 13 期《降落伞》提供成片和截图。仓库没有这两期的完整工程。
+
+在新工作目录复制模板，补齐 `style_3x4.css`、`timeline_data_female_detective.js`、`timeline_detective.json` 和原画。同步修改脚本里的 HTML、输出文件名与 QA 取样点，准备 `build/master_audio_detective.wav`。在该目录运行 `node render_3x4.mjs --detective --qa` 检查关键帧，再去掉 `--qa` 导出。缺少时间轴时，请先准备当期数据。
+
+## 参与和授权
+
+[贡献指南与发布计划](CONTRIBUTING.md) · [MIT 许可](LICENSE) · [音效清单](resources/sfx/README.md)
+
+第三方字体、音效及图像的再分发授权尚未逐项核实。打包或商用前请核对各自许可，必要时换成自己有权使用的素材。

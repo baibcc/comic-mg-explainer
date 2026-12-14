@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>为什么会有月相？ · Comic MG</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#181a20;color:#ffeac1;font:16px system-ui;display:grid;place-items:center;min-height:100svh}
+main{width:min(94vw,59vh,500px)}article{aspect-ratio:3/4;background:linear-gradient(#25160655,#25160666),url(resources/tabletop/studio_desk_4k.jpg) center/cover;display:grid;place-items:center;container-type:inline-size}
+section{background:#f3e6c7;color:#23212a;width:81%;padding:5%;transform:rotate(-3deg);box-shadow:4px 9px 16px #0009;position:relative}
+section:before{content:'';position:absolute;left:46%;top:-2%;width:5cqw;height:5cqw;border-radius:50%;background:radial-gradient(at 30% 20%,salmon,firebrick 54%,#511);box-shadow:2px 4px 4px #0006}
+b{color:#a23121;letter-spacing:.12em;font:700 3cqw monospace}h1{font-size:6cqw;margin:.4em 0}p{font-size:4cqw;line-height:1.5;min-height:4.5em;margin:.5em 0 0}svg{width:100%;background:radial-gradient(#454653 1px,transparent 1px) 0 0/6px 6px,#151c2b;border:3px solid}
+nav{display:flex;justify-content:space-between;align-items:center;margin-top:12px}button{background:#f3e6c7;border:none;padding:10px 16px;font-weight:bold;cursor:pointer}button:hover{background:#ffbb48}
+</style>
+<main><article><section><b>CASE 01 / LUNAR PHASES</b><h1>月亮为什么会变形？</h1>
+<svg viewBox="0 0 300 192" role="img" aria-label="从地球看到的月面亮区示意"><circle cx="150" cy="96" r="74" fill="#373f50" stroke="#f7db96"/><path fill="#ffdd91" id="lit"/></svg>
+<p aria-live="polite"></p></section></article>
+<nav><button id="prev">← 上一张</button><output></output><button id="next">下一张 →</button></nav></main>
+<script>
+const cards=[
+['M150 22 A74 74 0 0 1 150 170 A48 74 0 0 0 150 22','蛾眉月｜太阳照亮了半个月球。从地球看去，我们只能看到亮面的窄窄一弯。'],
+['M150 22 A74 74 0 0 1 150 170 Z','上弦月｜月球沿轨道前进，我们看见的亮区逐渐扩大，恰好占了月面的一半。'],
+['M150 22 A74 74 0 1 1 149.99 22','满月｜这时，受光的一面几乎正对地球。月球形状没变，变的是我们看它的角度。']
+]
+let index=0
+function show(step){
+index=(index+step+cards.length)%cards.length
+document.querySelector('#lit').setAttribute('d',cards[index][0])
+document.querySelector('p').textContent=cards[index][1]
+document.querySelector('output').textContent=(index+1)+' / '+cards.length
+}
+document.querySelector('#prev').onclick=()=>show(-1)
+document.querySelector('#next').onclick=()=>show(1)
+onkeydown=e=>{if(e.key==='ArrowRight')show(1);if(e.key==='ArrowLeft')show(-1)}
+show(0)
+</script></html>
