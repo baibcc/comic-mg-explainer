@@ -23,3 +23,19 @@
   - `fonts/`：5 款免费可商用字体（阿里巴巴普惠体 Bold/Heavy、得意黑、站酷快乐体、站酷庆科黄油体）。
   - `sfx/`：49 类短视频卡点 WAV 音效与用法清单。
 - `scripts/extract-25d-vision.swift`：macOS 原生 Vision 前景 2.5D 抠图脚本（纯本地运行，零密钥）。
+- `demo/`：成品演示样片（见下）。
+
+## 成品演示（Demo）
+
+第 13 期《降落伞》—— 用本技能包端到端产出的 81 秒成片（3:4 竖方 `1080×1440`，30fps），完整演示「侦探大画桌漫游 + 流光红绳线索墙 + 复古美漫原画 + 丁达尔体积光」的最终效果。
+
+- 成片：[`demo/13-降落伞/13-降落伞-3x4-侦探画桌完播增强版.mp4`](demo/13-降落伞/13-降落伞-3x4-侦探画桌完播增强版.mp4)
+- 关键帧（14 张分镜截图）：[`demo/13-降落伞/keyframes/`](demo/13-降落伞/keyframes/)
+
+| 开篇 · 画桌全貌 | 破框主角冲击 | 张伞瞬间 |
+|---|---|---|
+| ![画桌全貌](demo/13-降落伞/keyframes/kf_01_desk_overview.png) | ![主角破框](demo/13-降落伞/keyframes/kf_02_s0_hero_burst.png) | ![张伞瞬间](demo/13-降落伞/keyframes/kf_03_s0_snap_open.png) |
+
+| 因果公式 | 结尾金句 |
+|---|---|
+| ![因果公式](demo/13-降落伞/keyframes/kf_13_s4_causal_formula.png) | ![结尾金句](demo/13-降落伞/keyframes/kf_14_s4_finale_trivia.png) |

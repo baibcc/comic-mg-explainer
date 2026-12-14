@@ -8,12 +8,14 @@ resources/bgm/usage-history.json
 resources/bgm/catalog.json
 *.usage.json
 
-# 临时与导出产物
-*.mp4
+# 临时与导出产物（demo 里的成品视频保留，见下行）
 *.mov
 output/
 build/
 .node_modules/
+# 忽略脚本临时导出的 mp4，但保留 demo/ 下的成品
+*.mp4
+!demo/**/*.mp4
 
 # IDE
 .idea/
