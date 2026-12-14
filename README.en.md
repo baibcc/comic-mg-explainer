@@ -1,5 +1,7 @@
 # Comic MG Explainer
 
+By **[@黑脸老白](https://github.com/baibcc)**
+
 [中文首页](README.md) · [Watch Parachute](https://github.com/baibcc/comic-mg-explainer/blob/main/demo/13-降落伞/13-降落伞-3x4-侦探画桌完播增强版.mp4) · [14 storyboard frames](https://github.com/baibcc/comic-mg-explainer/tree/main/demo/13-降落伞/keyframes)
 
 A Chinese-language Codex skill for science explainers. Arrange illustrated cards on a detective’s desk, connect them with camera moves, and use SVG diagrams to explain what changes between shots. The production templates target 1080 × 1440 at 30 fps.

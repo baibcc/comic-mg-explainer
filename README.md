@@ -1,5 +1,7 @@
 # Comic MG Explainer
 
+作者 **[@黑脸老白](https://github.com/baibcc)**
+
 **把一段科普讲稿，拆成一桌能看懂的漫画线索。** [English guide](README.en.md)
 
 这是一个面向 Codex 的中文创作技能包。它把复古美漫分镜、侦探画桌运镜、SVG 图解和逐帧导出流程放在同一个项目里。默认成片规格为 1080 × 1440，30 fps。
